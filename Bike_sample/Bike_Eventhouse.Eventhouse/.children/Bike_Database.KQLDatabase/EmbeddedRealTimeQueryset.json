@@ -1,0 +1,22 @@
+{
+  "queryset": {
+    "version": "1.0.0",
+    "dataSources": [
+      {
+        "id": "2a9db669-2243-463b-be24-5c1036fd36d0",
+        "clusterUri": "https://trd-s5dqnsd6dsg5mxaz7p.z9.kusto.fabric.microsoft.com",
+        "type": "Fabric",
+        "databaseItemId": "af834626-3dfa-473d-adb7-20cc31b76545"
+      }
+    ],
+    "tabs": [
+      {
+        "id": "2128e349-4fff-416f-a6e6-63a4e8927dd1",
+        "content": " SELECT CASE\n          WHEN Neighbourhood IS NULL OR Neighbourhood = '' THEN 'Unidentified'\n          ELSE Neighbourhood\n        END AS Neighbourhood,\n        SUM(No_Bikes) AS [Total Number of Bikes]\n FROM Bikestream\n GROUP BY CASE\n            WHEN Neighbourhood IS NULL OR Neighbourhood = '' THEN 'Unidentified'\n            ELSE Neighbourhood\n          END\n HAVING Neighbourhood = 'Chelsea'\n ORDER BY Neighbourhood ASC;",
+        "title": "Tab",
+        "dataSourceId": "2a9db669-2243-463b-be24-5c1036fd36d0"
+      }
+    ],
+    "querysetType": "Embedded"
+  }
+}

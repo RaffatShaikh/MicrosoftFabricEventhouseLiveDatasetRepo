@@ -1,0 +1,43 @@
+{
+  "sources": [
+    {
+      "id": "f3e4593b-80f4-40f9-95b3-c5a1a975f9bb",
+      "name": "Bicycles",
+      "type": "SampleData",
+      "properties": {
+        "type": "Bicycles"
+      }
+    }
+  ],
+  "destinations": [
+    {
+      "id": "2c518a66-2452-4ce1-a3f7-350bf168f39e",
+      "name": "d9acfb3d-bf59-41fd-9319-cca075b5836d",
+      "type": "Eventhouse",
+      "properties": {
+        "dataIngestionMode": "DirectIngestion",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "itemId": "31b76545-20cc-adb7-473d-3dfaaf834626",
+        "tableName": "Bikestream",
+        "connectionName": "Bike_DC_data_connection",
+        "mappingRuleName": "Bikestream_Mapping"
+      },
+      "inputNodes": [
+        {
+          "name": "Bike_Eventstream-stream"
+        }
+      ]
+    }
+  ],
+  "streams": [
+    {
+      "id": "b76500a6-89e4-4e54-adfa-832e10f26ba8",
+      "name": "Bike_Eventstream-stream",
+      "type": "DefaultStream",
+      "properties": {},
+      "inputNodes": []
+    }
+  ],
+  "operators": [],
+  "compatibilityLevel": "1.1"
+}

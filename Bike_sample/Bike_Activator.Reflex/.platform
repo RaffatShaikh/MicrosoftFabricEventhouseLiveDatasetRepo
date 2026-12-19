@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Reflex",
+    "displayName": "Bike_Activator",
+    "description": "Bike_Activator"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4d881c6b-9227-b6cd-4115-257c2e0e5e0d"
+  }
+}
